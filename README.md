@@ -216,10 +216,6 @@ DELETE /books/:id
 
 ---
 
-## 👤 Author
-
-**Nischal Aremanda**  
-Backend & Full‑Stack Developer
 
 
 
